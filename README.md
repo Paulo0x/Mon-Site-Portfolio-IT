@@ -13,10 +13,10 @@ Bienvenue sur le dépôt de mon projet personnel ! Ce site est mon espace dédi�
 Ce projet est un site web moderne conçu pour héberger mon portfolio et un blog technique. En tant qu'étudiant chez **O'clock**, j'utilise cette plateforme pour documenter mes tutoriels et mes retours d'expérience.
 
 ### 🛠️ Stack Technique
-* **Framework :** Next.js (App Router)
+* **Framework :** Next.js 
 * **Langage :** TypeScript
 * **Styling :** Tailwind CSS
-* **Animations :** Framer Motion (si utilisé)
+* **Animations :** Framer Motion 
 * **Déploiement :** Vercel / GitHub Actions
 
 ---
