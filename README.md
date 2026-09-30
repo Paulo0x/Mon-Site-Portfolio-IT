@@ -2,7 +2,6 @@
 
 Bienvenue sur le dépôt de mon projet personnel ! Ce site est mon espace dédié au partage de connaissances sur l'**Administration Système**, les **Réseaux** et la **Cybersécurité**.
 
-[![Site Live](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](TON_LIEN_DEPLOIEMENT_ICI)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
